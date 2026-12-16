@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Shell Project</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #8fd3f4; font-family: system-ui, sans-serif; }
+  canvas { display: block; touch-action: none; }
+  #hud { position: fixed; left: 4vw; top: 5vh; color: #fff; font-size: 2.2vh; text-shadow: 0 1px 3px #0008; line-height: 1.5; }
+  #gems { position: fixed; right: 4vw; top: 5vh; color: #fff; font-size: 4vh; font-weight: 700; text-shadow: 0 2px 4px #0008; }
+  #say { position: fixed; left: 50%; bottom: 9vh; transform: translateX(-50%); max-width: 70vw; background: #fffdf5; color: #2b3a2e;
+         border-radius: 2vh; padding: 1.6vh 3vh; font-size: 3vh; box-shadow: 0 .6vh 2vh #0004; opacity: 0; transition: opacity .25s; }
+  #lock { position: fixed; inset: 0; display: grid; place-items: center; background: #1d3b4f; color: #fff; }
+  #lock[hidden], #load[hidden] { display: none; }
+  #lock form { width: min(80vw, 900px); display: grid; gap: 2.5vh; text-align: center; }
+  #lock h1 { font-size: 5vh; margin: 0; }
+  #lock p { font-size: 2.6vh; margin: 0; opacity: .85; min-height: 3.4vh; }
+  #lock input { font-size: 3.4vh; padding: 1.6vh 2vh; border-radius: 1.5vh; border: .4vh solid #7fd0c8; text-align: center; }
+  #lock button { font-size: 3.4vh; padding: 1.6vh; border-radius: 1.5vh; border: 0; background: #7fd0c8; color: #12303d; font-weight: 700; }
+  #lock button:disabled { opacity: .5; }
+  #load { position: fixed; inset: 0; display: grid; place-items: center; background: #8fd3f4; color: #fff; font-size: 4vh; }
+</style>
+</head>
+<body>
+<div id="hud"></div>
+<div id="gems">◆ 0</div>
+<div id="say"></div>
+<div id="load" hidden>Loading…</div>
+<div id="lock" hidden>
+  <form id="lock-form">
+    <h1>Say the secret words</h1>
+    <input id="lock-phrase" type="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" aria-label="Secret words">
+    <button id="lock-go" type="submit">Open</button>
+    <p id="lock-msg">Type all the words, with a space between each.</p>
+  </form>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
