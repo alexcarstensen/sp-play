@@ -70,7 +70,13 @@
   .ui-namewrap { position: absolute; inset: 0; z-index: 2; background: #fffdf5f2; border-radius: 2.6vh; display: grid; align-content: center; gap: 2vh; padding: 4vh; }
   .ui-namehint { font-size: 3vh; text-align: center; }
   .ui-name { font-size: 3.6vh; padding: 1.2vh 2vh; border-radius: 1.4vh; border: .4vh solid var(--sea); text-align: center; }
-  .ui-namewrap .ui-done { margin: 0 auto; padding: 1.2vh 5vh; font-size: 3vh; }
+  .ui-namewrap { gap: 1.4vh; }
+  .ui-namehint { font-size: 2.4vh; }
+  .ui-keys { display: grid; gap: .8vh; justify-items: center; }
+  .ui-keyrow { display: flex; gap: .8vh; }
+  .ui-key { font: inherit; font-size: 3vh; font-weight: 700; width: 5.6vh; height: 5.6vh; border-radius: 1.2vh; border: .35vh solid transparent; background: #f3eedd; color: inherit; cursor: pointer; }
+  .ui-key.wide { width: auto; padding: 0 2.4vh; }
+  .ui-key.sel { border-color: var(--sea); background: #e2f3f2; }
   .ui-bar { position: relative; height: 5vh; background: #e4dcc6; border-radius: 2.5vh; overflow: hidden; margin: 1vh 0; }
   .ui-zone { position: absolute; top: 0; bottom: 0; background: #7fd08a; }
   .ui-dot { position: absolute; top: .5vh; width: 4vh; height: 4vh; margin-left: -2vh; border-radius: 50%; background: #e9853a; }
@@ -87,6 +93,6 @@
     <p id="lock-msg">Type all the words, with a space between each.</p>
   </form>
 </div>
-<script src="game.js"></script>
+<script src="game.js?v=9822993d0a"></script>
 </body>
 </html>
