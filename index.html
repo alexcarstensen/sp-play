@@ -22,6 +22,8 @@
   .ui-root { position: fixed; inset: 0; pointer-events: none; z-index: 10; font-size: 2.7vh; }
   .ui-root > * { pointer-events: auto; }
   .ui-hud { position: absolute; right: 4vw; top: 5vh; color: #fff; font-size: 3.2vh; text-shadow: 0 .2vh .5vh #0009; text-align: right; pointer-events: none; }
+  .ui-hud small { display: block; font-size: 2.3vh; font-weight: 400; max-width: 44vw; margin-top: .6vh; background: #23322cb0; padding: .6vh 1.4vh; border-radius: 1.2vh; text-shadow: none; }
+  .ui-hud small:empty { display: none; }
   .ui-timer { display: block; width: 26vw; height: 1.6vh; background: #0005; border-radius: 1vh; margin-top: 1vh; overflow: hidden; }
   .ui-timer i { display: block; height: 100%; background: #fff6a0; }
   .ui-hint { position: absolute; left: 50%; bottom: 8vh; transform: translateX(-50%); background: #23322cdd; color: #fff; padding: 1vh 2.4vh; border-radius: 3vh; font-size: 2.6vh; pointer-events: none; white-space: nowrap; }
@@ -97,6 +99,6 @@
     <p id="lock-msg">Type all the words, with a space between each.</p>
   </form>
 </div>
-<script src="game.js?v=5be25d9e6f"></script>
+<script src="game.js?v=737d5720a5"></script>
 </body>
 </html>
