@@ -77,6 +77,10 @@
   .ui-key { font: inherit; font-size: 3vh; font-weight: 700; width: 5.6vh; height: 5.6vh; border-radius: 1.2vh; border: .35vh solid transparent; background: #f3eedd; color: inherit; cursor: pointer; }
   .ui-key.wide { width: auto; padding: 0 2.4vh; }
   .ui-key.sel { border-color: var(--sea); background: #e2f3f2; }
+  .ui-map { flex-direction: row; gap: 3vh; width: auto; max-width: 96vw; max-height: 94vh; align-items: flex-start; padding: 2.4vh; }
+  .ui-map canvas { border-radius: 1.6vh; display: block; }
+  .ui-mapside { width: 30vh; font-size: 2.4vh; }
+  .ui-mapside p { margin: 0 0 1.2vh; }
   .ui-bar { position: relative; height: 5vh; background: #e4dcc6; border-radius: 2.5vh; overflow: hidden; margin: 1vh 0; }
   .ui-zone { position: absolute; top: 0; bottom: 0; background: #7fd08a; }
   .ui-dot { position: absolute; top: .5vh; width: 4vh; height: 4vh; margin-left: -2vh; border-radius: 50%; background: #e9853a; }
@@ -93,6 +97,6 @@
     <p id="lock-msg">Type all the words, with a space between each.</p>
   </form>
 </div>
-<script src="game.js?v=9822993d0a"></script>
+<script src="game.js?v=5be25d9e6f"></script>
 </body>
 </html>
