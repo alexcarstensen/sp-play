@@ -62,11 +62,15 @@
   .ui-creator .ui-list { gap: .6vh; }
   .ui-creator .ui-swatch { width: 3.2vh; height: 3.2vh; }
   .ui-tabs { display: flex; gap: 1vh; margin-bottom: 1.6vh; }
-  .ui-tab { padding: .8vh 2vh; border-radius: 1.4vh; background: #f3eedd; font-size: 2.5vh; }
+  .ui-tab { padding: .8vh 2vh; border-radius: 1.4vh; background: #f3eedd; font: inherit; font-size: 2.5vh; color: inherit; border: 0; cursor: pointer; }
+  .ui-done { margin-left: auto; background: var(--gold); font-weight: 700; }
   .ui-tab.sel { background: var(--sea); color: #fff; }
   .ui-value { font-weight: 700; display: flex; align-items: center; gap: 1vh; }
   .ui-swatch { display: inline-block; width: 4vh; height: 4vh; border-radius: 50%; border: .3vh solid #0003; }
-  .ui-name { position: absolute; left: 3.6vh; right: 3.6vh; top: 9vh; font-size: 3.4vh; padding: 1.2vh 2vh; border-radius: 1.4vh; border: .4vh solid var(--sea); }
+  .ui-namewrap { position: absolute; inset: 0; z-index: 2; background: #fffdf5f2; border-radius: 2.6vh; display: grid; align-content: center; gap: 2vh; padding: 4vh; }
+  .ui-namehint { font-size: 3vh; text-align: center; }
+  .ui-name { font-size: 3.6vh; padding: 1.2vh 2vh; border-radius: 1.4vh; border: .4vh solid var(--sea); text-align: center; }
+  .ui-namewrap .ui-done { margin: 0 auto; padding: 1.2vh 5vh; font-size: 3vh; }
   .ui-bar { position: relative; height: 5vh; background: #e4dcc6; border-radius: 2.5vh; overflow: hidden; margin: 1vh 0; }
   .ui-zone { position: absolute; top: 0; bottom: 0; background: #7fd08a; }
   .ui-dot { position: absolute; top: .5vh; width: 4vh; height: 4vh; margin-left: -2vh; border-radius: 50%; background: #e9853a; }
