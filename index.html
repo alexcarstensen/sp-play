@@ -104,6 +104,10 @@
   .whittle .w-zone { position: absolute; left: 36%; width: 28%; top: 0; bottom: 0; background: #5fbf5a; }
   .whittle .w-mark { position: absolute; top: -1vh; bottom: -1vh; width: 1.2vh; margin-left: -.6vh; background: #23322c; border-radius: .6vh; }
   .whittle .w-curls { font-size: 4.4vh; margin: 2.4vh 0 1vh; letter-spacing: .6vh; }
+  .topple-root { position: fixed; inset: 0; z-index: 22; background: #1a1d4a; pointer-events: auto; }
+  .topple-root canvas { width: 100%; height: 100%; object-fit: contain; display: block; }
+  .topple-msg { position: absolute; left: 50%; top: 4vh; transform: translateX(-50%); max-width: 60vw; text-align: center; color: #fff; font-family: Georgia, serif; font-size: 3.6vh; text-shadow: 0 .3vh 1vh #000a; }
+  .topple-foot { position: absolute; left: 0; right: 0; bottom: 1.6vh; text-align: center; color: #fffc; font-size: 2.2vh; }
   .world-fade { position: fixed; inset: 0; z-index: 24; background: radial-gradient(circle at 50% 50%, var(--glow, #fff) 0%, #0b1620 70%); opacity: 0; pointer-events: none; transition: opacity .6s; display: grid; place-items: center; text-align: center; color: #fff; font-family: Georgia, serif; }
   .world-fade.on { opacity: 1; }
   .world-fade b { display: block; font-size: 9vh; text-shadow: 0 .5vh 2vh #000a; letter-spacing: .3vh; }
@@ -131,6 +135,6 @@
     <p id="lock-msg">Type all the words, with a space between each.</p>
   </form>
 </div>
-<script src="game.js?v=7c75cdc32b"></script>
+<script src="game.js?v=889c030891"></script>
 </body>
 </html>
