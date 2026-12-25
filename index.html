@@ -117,6 +117,14 @@
   .council-book p { margin: .9vh 0; } .council-book i { font-style: normal; font-weight: bold; display: block; } .council-book u { text-decoration: none; color: #8a5a36; } .council-book small { opacity: .7; }
   canvas.rumble { animation: rumble .18s linear infinite; } canvas.rumble-big { animation: rumble .12s linear infinite; scale: 1.02; }
   @keyframes rumble { 0% { translate: 0 0; } 25% { translate: .5vh -.3vh; } 50% { translate: -.4vh .4vh; } 75% { translate: .3vh .3vh; } }
+  .ui-panel.progress { left: 50%; top: 50%; transform: translate(-50%, -50%); width: min(84vw, 150vh); max-height: 92vh; overflow: auto; background: #fff8e6; color: #23322c; }
+  .progress h2 { margin: 0 0 1.2vh; font-family: Georgia, serif; } .progress h3 { margin: 1.8vh 0 .8vh; font-size: 2.6vh; }
+  .pg-bar { display: block; height: 2vh; background: #e4dcc6; border-radius: 1vh; overflow: hidden; } .pg-bar i { display: block; height: 100%; border-radius: 1vh; transition: width .6s; }
+  .pg-big { display: grid; grid-template-columns: auto auto 1fr; align-items: center; gap: 1.6vh; } .pg-big b { font-size: 6vh; line-height: 1; } .pg-big span { font-size: 2.4vh; } .pg-big .pg-bar { height: 3vh; }
+  .pg-clans { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4vh 3vw; margin-top: 1.8vh; } .pg-clans b { font-size: 2.4vh; display: block; margin-bottom: .4vh; filter: brightness(.72); } .pg-clans small { font-size: 1.9vh; opacity: .85; }
+  .pg-line { margin-top: 1.4vh; font-size: 2.1vh; }
+  .pg-extras { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: .5vh 2.4vw; font-size: 2vh; } .pg-extras div { display: flex; justify-content: space-between; border-bottom: .15vh dotted #b9ae90; padding: .3vh 0; } .pg-extras .full { color: #2f7d4a; } .pg-extras .full b::after { content: ' ✓'; }
+  .pg-foot { display: block; margin-top: 1.6vh; opacity: .75; font-size: 1.9vh; }
   .world-fade { position: fixed; inset: 0; z-index: 24; background: radial-gradient(circle at 50% 50%, var(--glow, #fff) 0%, #0b1620 70%); opacity: 0; pointer-events: none; transition: opacity .6s; display: grid; place-items: center; text-align: center; color: #fff; font-family: Georgia, serif; }
   .world-fade.on { opacity: 1; }
   .world-fade b { display: block; font-size: 9vh; text-shadow: 0 .5vh 2vh #000a; letter-spacing: .3vh; }
@@ -144,6 +152,6 @@
     <p id="lock-msg">Type all the words, with a space between each.</p>
   </form>
 </div>
-<script src="game.js?v=d93ead475d"></script>
+<script src="game.js?v=fe5d65d5b7"></script>
 </body>
 </html>
